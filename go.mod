@@ -4,15 +4,15 @@ go 1.27
 
 require (
 	github.com/evanphx/json-patch v5.9.11+incompatible
-	github.com/go-logr/logr v1.4.3
-	github.com/onsi/ginkgo/v2 v2.28.1
-	github.com/onsi/gomega v1.39.1
-	go.uber.org/zap v1.27.1
-	k8s.io/api v0.35.0
-	k8s.io/apimachinery v0.35.0
-	k8s.io/client-go v0.35.0
-	sigs.k8s.io/cluster-api v1.12.3
-	sigs.k8s.io/controller-runtime v0.23.1
+	github.com/go-logr/logr v1.4.4
+	github.com/onsi/ginkgo/v2 v2.40.1
+	github.com/onsi/gomega v1.47.3
+	go.uber.org/zap v1.28.0
+	k8s.io/api v0.38.0
+	k8s.io/apimachinery v0.38.0
+	k8s.io/client-go v0.38.0
+	sigs.k8s.io/cluster-api v1.15.1
+	sigs.k8s.io/controller-runtime v0.25.3
 )
 
 require (
